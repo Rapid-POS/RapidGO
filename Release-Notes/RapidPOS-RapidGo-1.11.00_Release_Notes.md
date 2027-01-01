@@ -1,6 +1,6 @@
 # RapidGO v1.11.00 Release Notes
 
-**Release Date:** {{Month Day, Year}}
+**Release Date:** January 4th, 2027
 
 _A more reliable Pick/Verify order list, a clearer Receiving error, and better tracking of which handheld made a change._
 
